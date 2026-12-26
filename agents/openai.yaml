@@ -1,0 +1,4 @@
+interface:
+  display_name: "study-review"
+  short_description: "结合课件和作业逐章复习，用交互图解讲透原理、推导和解题思路"
+  default_prompt: "请用 $study-review 读取这门课的资料，先整理各章重点，再按老师的方法带我逐章复习。"
